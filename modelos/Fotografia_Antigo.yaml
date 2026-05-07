@@ -1,0 +1,70 @@
+info:
+  nome: "Fotografia - Antigo"
+  descricao: "Para fotos reveladas ou digitais. Foco na cena retratada."
+
+campos:
+  - id: "o:resource_template"
+    label: "O modelo de descrição no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "o:resource_class"
+    label: "A classe do documento no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "dcterms:spatial"
+    label: "Local representado na fotografia ou imagem"
+    cmd: "O Local representado na fotografia ou imagem"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:title"
+    label: "Título ou legenda da fotografia"
+    cmd: "O Título ou Legenda da fotografia"
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "foaf:depicts"
+    label: "Pessoas na fotografia ou imagem (Identifique quem aparece)"
+    cmd: "As pessoas na fotografia ou imagem (Identifique quem aparece)"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:description"
+    label: "Descrição detalhada (Contexto visual, iluminação, composição)"
+    cmd: "Uma descrição detalhada (Contexto visual, iluminação, composição)"
+    tipo: "LONGO"
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "As Palavras-chave"
+    cmd: "As Palavras-chave"
+    tipo: "PALAVRAS"
+    use: "1"
+
+  - id: "schema:contentLocation"
+    label: "Código de Localização Física do item\\n<small>(Instituição-Prédio-Andar-Sala-Corredor-Armário-Prateleira)</small>"
+    cmd: ""
+    tipo: ""
+    use: "2"
+
+  - id: "dcterms:created"
+    label: "Data da captura da imagem (AAAA-MM-DD)"
+    cmd: "A data da captura da imagem (AAAA-MM-DD)"
+    tipo: "DATA"
+    use: "3"
+
+  - id: "dcterms:creator"
+    label: "Nome do fotógrafo(a) / autor"
+    cmd: "O nome do Fotógrafo(a) / Autor"
+    tipo: ""
+    use: "3"
+
+  - id: "dcterms:medium"
+    label: "Técnica ou processo (ex. Digital, Papel albuminado, Gelatina e prata)"
+    cmd: "A Técnica ou processo (ex. Digital, Papel albuminado, Gelatina e prata)"
+    tipo: ""
+    use: "3"

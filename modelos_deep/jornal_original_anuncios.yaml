@@ -1,0 +1,58 @@
+info:
+  nome: "Jornal (original) - Anúncios Comerciais"
+  descricao: "Modelo para descrição de publicidade, reclames e anúncios de serviços."
+
+campos:
+  - id: "o:resource_template"
+    label: "O modelo de descrição no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "o:resource_class"
+    label: "A classe do documento no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "dcterms:title"
+    label: "Nome do Estabelecimento comercial ou o Título de destaque do anúncio"
+    cmd: "Nome do Estabelecimento comercial ou o Título de destaque do anúncio"
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "dcterms:publisher"
+    label: "O nome da entidade anunciante (Empresa, Loja ou Pessoa)"
+    cmd: "O nome da entidade anunciante (Empresa, Loja ou Pessoa)"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:description"
+    label: "Um resumo dos produtos anunciados"
+    cmd: "Um resumo dos produtos ou serviços anunciados"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:spatial"
+    label: "O endereço completo do estabelecimento (Rua, Número, Cidade)"
+    cmd: "O endereço completo do estabelecimento (Rua, Número, Cidade)"
+    tipo: ""
+    use: "1"
+
+  - id: "bibo:content"
+    label: "Um resumo do texto do anúncio"
+    cmd: "Um resumo do texto do anúncio"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "As Palavras-chave"
+    cmd: "As Palavras-chave"
+    tipo: "PALAVRAS"
+    use: "1"
+
+  - id: "dcterms:type"
+    label: "Tipo deste documento ou item (jornal - carta - artigo jornalistico - etc.)"
+    cmd: "Tipo deste documento ou item (jornal - carta - artigo jornalistico - etc.)"
+    tipo: ""
+    use: "1"

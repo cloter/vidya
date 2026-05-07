@@ -1,0 +1,58 @@
+info:
+  nome: "Jornal (original) - Artigos e Matérias"
+  descricao: "Modelo para descrição granular de notícias, artigos de opinião e colunas extraídos da edição."
+
+campos:
+  - id: "o:resource_template"
+    label: "O modelo de descrição no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "o:resource_class"
+    label: "A classe do documento no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "dcterms:title"
+    label: "A Manchete ou Título principal da matéria"
+    cmd: "A Manchete ou Título principal da matéria"
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "dcterms:alternative"
+    label: "O Subtítulo, Linha Fina ou Olho que complementa o título (se houver)"
+    cmd: "O Subtítulo, Linha Fina ou Olho que complementa o título (se houver)"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:creator"
+    label: "O nome do Jornalista ou Autor (apenas se houver assinatura explícita)"
+    cmd: "O nome do Jornalista ou Autor (apenas se houver assinatura explícita)"
+    tipo: ""
+    use: "1"
+
+  - id: "bibo:content"
+    label: "O texto da matéria, sem erros evidentes de OCR nem hífens de quebra de linha"
+    cmd: "O texto da matéria, sem erros evidentes de OCR nem hífens de quebra de linha"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "bibo:pageStart"
+    label: "O número da página onde esta o título desta matéria"
+    cmd: "O número da página onde esta o título desta matéria"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "As Palavras-chave"
+    cmd: "As Palavras-chave"
+    tipo: "PALAVRAS"
+    use: "1"
+
+  - id: "dcterms:type"
+    label: "Tipo deste documento ou item (jornal - carta - artigo jornalistico - etc.)"
+    cmd: "Tipo deste documento ou item (jornal - carta - artigo jornalistico - etc.)"
+    tipo: ""
+    use: "1"

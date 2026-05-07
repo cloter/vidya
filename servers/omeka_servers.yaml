@@ -1,0 +1,10 @@
+profiles:
+  - name: "Omeka S Account Name"
+    username: "Omeka-S-Account-Name"
+    url: "https://your_omakas_domain"
+    port: ":443"
+    key_id: "API_KEY_ID"
+    key_cred: "API_KEY_CRED"
+    path: ""
+
+

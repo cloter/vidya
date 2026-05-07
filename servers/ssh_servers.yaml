@@ -1,0 +1,7 @@
+profiles:
+  - name: "OmekaS_SSH_server_URI_name"
+    url: "OmekaS_ssh_server_URI"
+    port: 22
+    user: "server_ssh_username"
+    pwd: "server_ssh_userpass"
+    

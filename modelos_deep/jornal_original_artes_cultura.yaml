@@ -1,0 +1,64 @@
+info:
+  nome: "Jornal (original) - Cultura, Artes e Espetáculos"
+  descricao: "Modelo para resenhas, críticas, programação de cinema/teatro e notas sobre literatura e artes plásticas."
+
+campos:
+  - id: "dcterms:title"
+    label: "O Título da matéria, crítica ou chamada do evento"
+    cmd: "O Título da matéria, crítica ou chamada do evento"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:alternative"
+    label: "O Nome da Obra em destaque (Nome do Filme, Título do Livro ou Nome da Peça)"
+    cmd: "O Nome da Obra em destaque (Nome do Filme, Título do Livro ou Nome da Peça)"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:type"
+    label: "Categoria cultural (ex. Cinema, Teatro, Literatura, Música, Exposição)"
+    cmd: "Categoria cultural (ex. Cinema, Teatro, Literatura, Música, Exposição)"
+    tipo: ""
+    use: "1"
+
+  - id: "foaf:name"
+    label: "Artistas principais citados (Autor do livro, Diretor do filme, Atores ou Pintor)"
+    cmd: "Artistas principais citados (Autor do livro, Diretor do filme, Atores ou Pintor)"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:creator"
+    label: "O nome do Crítico ou Jornalista que assina a resenha (se houver)"
+    cmd: "O nome do Crítico ou Jornalista que assina a resenha (se houver)"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:spatial"
+    label: "O local de exibição ou evento (ex. Cine Teatro Ópera, Biblioteca Pública, Clube X)"
+    cmd: "O local de exibição ou evento (ex. Cine Teatro Ópera, Biblioteca Pública, Clube X)"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:date"
+    label: "Datas relevantes mencionadas (data da estreia, temporada ou sessão)"
+    cmd: "Datas relevantes mencionadas (data da estreia, temporada ou sessão)"
+    tipo: "DATA"
+    use: "1"
+
+  - id: "dcterms:description"
+    label: "Sinopse curta da obra ou resumo da crítica"
+    cmd: "Sinopse curta da obra ou resumo da crítica"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "bibo:content"
+    label: "O texto completo da crítica ou nota cultural"
+    cmd: "O texto completo da crítica ou nota cultural"
+    tipo: "LONGO"
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "As Palavras-chave"
+    cmd: "As Palavras-chave"
+    tipo: "PALAVRAS"
+    use: "1"

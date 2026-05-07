@@ -1,0 +1,70 @@
+info:
+  nome: "Negativo Fotográfico - Antigo"
+  descricao: "Modelo para descrição de matrizes fotográficas (filmes)."
+
+campos:
+  - id: "o:resource_template"
+    label: "O modelo de descrição no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "o:resource_class"
+    label: "A classe do documento no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "dcterms:title"
+    label: "Identificador ou Título (ex. 'Tira 05 - Fotograma 02')"
+    cmd: "O Identificador ou Título (ex. 'Tira 05 - Fotograma 02')"
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "dcterms:created"
+    label: "Data estimada da captura da imagem"
+    cmd: "A data estimada da captura da imagem"
+    tipo: "DATA"
+    use: "1"
+
+  - id: "dcterms:spatial"
+    label: "Local representado no negativo (Cidade, Rua, Monumento)"
+    cmd: "O local representado no negativo (Cidade, Rua, Monumento)"
+    tipo: ""
+    use: "1"
+
+  - id: "foaf:depicts"
+    label: "Pessoas no negativo (Identifique quem aparece)"
+    cmd: "As pessoas no negativo (Identifique quem aparece)"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:description"
+    label: "Descrição visual detalhada (Considere a inversão de cores se necessário)"
+    cmd: "Uma descrição visual detalhada (Considere a inversão de cores se necessário)"
+    tipo: "LONGO"
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "As Palavras-chave"
+    cmd: "As Palavras-chave"
+    tipo: ""
+    use: "1"
+
+  - id: "schema:contentLocation"
+    label: "Código de Localização Física do item\\n<small>(Instituição-Prédio-Andar-Sala-Corredor-Armário-Prateleira)</small>"
+    cmd: ""
+    tipo: ""
+    use: "2"
+
+  - id: "dcterms:creator"
+    label: "Nome do Fotógrafo(a) / Autor"
+    cmd: "Identificação do Fotógrafo(a) / Autor"
+    tipo: ""
+    use: "3"
+
+  - id: "dcterms:medium"
+    label: "Formato do filme (ex. 35mm, 120, placa de vidro)"
+    cmd: "O Formato do filme (ex. 35mm, 120, placa de vidro)"
+    tipo: ""
+    use: "3"

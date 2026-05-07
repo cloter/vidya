@@ -1,0 +1,58 @@
+info:
+  nome: "Livro Didático - Dimensão Espacial"
+  descricao: "Modelo para análise da representação de lugares, natureza e fronteiras."
+
+campos:
+  - id: "o:resource_template"
+    label: "O modelo de descrição no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "o:resource_class"
+    label: "A classe do documento no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "dcterms:title"
+    label: "Nome ou Descrição do Espaço"
+    cmd: "Extraia o nome do local ou elemento geográfico citado (ex - Sertão, Floresta, Província)."
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "Categoria Espacial"
+    cmd: "Classifique em - Natureza e Meio Físico, Território e Fronteira, ou Espaço Urbano vs. Rural."
+    tipo: ""
+    use: "1"
+
+  - id: "schema:ratingValue"
+    label: "Valência Ideológica"
+    cmd: "Atribua Valência Positiva (+) ou Valência Negativa (-) ao espaço."
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:description"
+    label: "Justificativa da Valência (Contexto)"
+    cmd: "Resuma como o espaço é tratado (ex - espaço hostil e barreira física, ou espaço a ser conquistado e rico em recursos)."
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "bibo:content"
+    label: "Unidade de Registro (Frase/Parágrafo)"
+    cmd: "Transcreva a frase ou parágrafo original onde o espaço é citado."
+    tipo: "LONGO"
+    use: "1"
+
+  - id: "dcterms:type"
+    label: "Tipo de Registro"
+    cmd: "Tipo deste documento ou item (ex - unidade de análise qualitativa - frase)."
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:creator"
+    label: "Autor"
+    cmd: "O nome do Autor do livro ao qual pertence esta item"
+    tipo: ""
+    use: "1"

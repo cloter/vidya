@@ -1,0 +1,46 @@
+info:
+  nome: "Jornal (original) - Obituários e Notas de Falecimento"
+  descricao: "Modelo para extração de dados genealógicos e notas de pesar."
+
+campos:
+  - id: "o:resource_template"
+    label: "O modelo de descrição no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "o:resource_class"
+    label: "A classe do documento no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "dcterms:title"
+    label: "O Nome completo do Falecido"
+    cmd: "O Nome completo do Falecido"
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "dcterms:date"
+    label: "A data do falecimento ou do sepultamento"
+    cmd: "A data exata do falecimento ou do sepultamento mencionada no texto"
+    tipo: "DATA"
+    use: "1"
+
+  - id: "dcterms:description"
+    label: "O texto da nota"
+    cmd: "O texto da nota, listando familiares citados e causa da morte (se houver)"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:spatial"
+    label: "O local do sepultamento"
+    cmd: "O local do sepultamento (Cemitério) ou velório"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "As Palavras-chave"
+    cmd: "As Palavras-chave"
+    tipo: "PALAVRAS"
+    use: "1"

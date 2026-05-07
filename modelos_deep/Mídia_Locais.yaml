@@ -1,0 +1,25 @@
+info:
+  nome: "Mídia - Locais e Regiões"
+  descricao: "Modelo para extração de cidades, estados, países ou regiões geográficas presentes na narrativa."
+campos:
+  - id: "dcterms:title"
+    label: "O nome da cidade, estado, país etc"
+    cmd: "O nome da cidade, estado, país ou região de interesse"
+    tipo: "TITULO"
+    use: "1"
+  - id: "dcterms:type"
+    label: "idade, Estado, País, Região, etc"
+    cmd:
+      O tipo de local (ex: Cidade, Estado, País, Região, Acidente Geográfico)
+    tipo: ""
+    use: "1"
+  - id: "dcterms:description"
+    label: "O contexto espacial ou a descrição"
+    cmd: "O contexto espacial ou a descrição do que acontece neste local durante a narrativa"
+    tipo: "CURTO"
+    use: "1"
+  - id: "dcterms:subject"
+    label: "As Palavras-chave associadas"
+    cmd: "As Palavras-chave associadas a este local"
+    tipo: "PALAVRAS"
+    use: "1"

@@ -1,0 +1,157 @@
+# ==========================================
+# ARQUIVO DE CONFIGURAÇÃO DE MODELOS DE IA
+# Gerado automaticamente via Script Bash
+# ==========================================
+
+informacoes_gerais:
+  versao_arquivo: "Edited v1.1"
+  data_atualizacao: "2026-04-28"
+
+modelos:
+  - nome: "anthropic/claude-3.7-sonnet"
+    informacoes_adicionais: {}
+
+  - nome: "anthropic/claude-opus-4.5"
+    informacoes_adicionais: {}
+
+  - nome: "anthropic/claude-opus-4.6"
+    informacoes_adicionais: {}
+
+  - nome: "anthropic/claude-opus-4.6-fast"
+    informacoes_adicionais: {}
+
+  - nome: "anthropic/claude-opus-4.7"
+    informacoes_adicionais: {}
+
+  - nome: "anthropic/claude-sonnet-4.5"
+    informacoes_adicionais: {}
+
+  - nome: "anthropic/claude-sonnet-4.6"
+    informacoes_adicionais: {}
+
+  - nome: "baidu/ernie-4.5-300b-a47b"
+    informacoes_adicionais: {}
+
+  - nome: "deepseek/deepseek-v4-flash"
+    informacoes_adicionais: {}
+
+  - nome: "deepseek/deepseek-v4-pro"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemini-2.0-flash-001"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemini-2.0-flash-lite-001"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemini-2.5-flash"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemini-2.5-flash-lite"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemini-2.5-pro"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemini-3.1-pro-preview"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemini-3-flash-preview"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemma-2-27b-it"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemma-3-12b-it"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemma-3-27b-it"
+    informacoes_adicionais: {}
+
+  - nome: "google/gemma-4-31b-it"
+    informacoes_adicionais: {}
+
+  - nome: "meta-llama/llama-3.1-70b-instruct"
+    informacoes_adicionais: {}
+
+  - nome: "meta-llama/llama-3.3-70b-instruct"
+    informacoes_adicionais: {}
+
+  - nome: "mistralai/mixtral-8x22b-instruct"
+    informacoes_adicionais: {}
+
+  - nome: "moonshotai/kimi-k2"
+    informacoes_adicionais: {}
+
+  - nome: "moonshotai/kimi-k2.5"
+    informacoes_adicionais: {}
+
+  - nome: "moonshotai/kimi-k2.6"
+    informacoes_adicionais: {}
+
+  - nome: "openai/gpt-5.4"
+    informacoes_adicionais: {}
+
+  - nome: "openai/gpt-5.4-mini"
+    informacoes_adicionais: {}
+
+  - nome: "openai/gpt-5.4-nano"
+    informacoes_adicionais: {}
+
+  - nome: "openai/gpt-5.4-pro"
+    informacoes_adicionais: {}
+
+  - nome: "qwen/qwen3-235b-a22b-2507"
+    informacoes_adicionais: {}
+
+  - nome: "qwen/qwen3.5-27b"
+    informacoes_adicionais: {}
+
+  - nome: "qwen/qwen3.6-plus"
+    informacoes_adicionais: {}
+
+  - nome: "qwen/qwen3-vl-32b-instruct"
+    informacoes_adicionais: {}
+
+  - nome: "deepseek-r1:14b"
+    informacoes_adicionais: {}
+
+  - nome: "deepseek-r1:8b"
+    informacoes_adicionais: {}
+
+  - nome: "gemma3:12b"
+    informacoes_adicionais: {}
+
+  - nome: "gemma3:4b"
+    informacoes_adicionais: {}
+
+  - nome: "gemma4:latest"
+    informacoes_adicionais: {}
+
+  - nome: "gpt-oss:latest"
+    informacoes_adicionais: {}
+
+  - nome: "llama3.1:latest"
+    informacoes_adicionais: {}
+
+  - nome: "llava:13b"
+    informacoes_adicionais: {}
+
+  - nome: "llava:7b"
+    informacoes_adicionais: {}
+
+  - nome: "mistral:7b"
+    informacoes_adicionais: {}
+
+  - nome: "qwen3:8b"
+    informacoes_adicionais: {}
+
+  - nome: "qwen3-vl:4b"
+    informacoes_adicionais: {}
+
+  - nome: "qwen3-vl:8b"
+    informacoes_adicionais: {}
+
+  - nome: "qwq:latest"
+    informacoes_adicionais: {}
+

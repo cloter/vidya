@@ -1,0 +1,40 @@
+info:
+  nome: "Mídia - Eventos e Acontecimentos"
+  descricao: "Modelo para extração de eventos, marcos temporais ou acontecimentos descritos no texto."
+
+campos:
+  - id: "o:resource_template"
+    label: "O modelo de descrição no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "o:resource_class"
+    label: "A classe do documento no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "dcterms:title"
+    label: "O nome ou título curto"
+    cmd: "O nome ou título curto do evento"
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "dcterms:date"
+    label: "A data, período ou época"
+    cmd: "A data, período ou época em que o evento ocorreu"
+    tipo: "DATA"
+    use: "1"
+
+  - id: "dcterms:description"
+    label: "A descrição detalhada"
+    cmd: "A descrição detalhada do acontecimento e seu impacto na narrativa"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "As Palavras-chave relacionadas"
+    cmd: "As Palavras-chave relacionadas ao evento"
+    tipo: "PALAVRAS"
+    use: "1"

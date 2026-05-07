@@ -1,0 +1,46 @@
+info:
+  nome: "Jornal (original) - Pessoas Citadas"
+  descricao: "Modelo para prosopografia e análise de discursos sobre pessoas citadas na edição."
+
+campos:
+  - id: "o:resource_template"
+    label: "O modelo de descrição no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "o:resource_class"
+    label: "A classe do documento no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "dcterms:title"
+    label: "Extraia o nome da pessoa"
+    cmd: "Extraia o nome da pessoa exatamente como aparece no texto"
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "foaf:name"
+    label: "Padronize o nome da pessoa para busca"
+    cmd: "Padronize o nome da pessoa para busca (Formato como Sobrenome, Nome)"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:source"
+    label: "O título da matéria ou artigo"
+    cmd: "Identifique o título da matéria ou artigo onde a pessoa foi citada"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:description"
+    label: "Resuma brevemente o contexto da citação"
+    cmd: "Resuma brevemente o contexto da citação (por que esta pessoa foi mencionada?)"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "As Palavras-chave"
+    cmd: "As Palavras-chave"
+    tipo: "PALAVRAS"
+    use: "1"

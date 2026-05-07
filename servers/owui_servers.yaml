@@ -1,0 +1,6 @@
+servers:
+  - name: "Local PC"
+    url: "http://openwebui_server_uri"
+    api_key: "openwebui_api_key"
+    index: 1
+

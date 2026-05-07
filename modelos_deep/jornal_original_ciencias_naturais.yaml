@@ -1,0 +1,71 @@
+info:
+  nome: "Jornal (original) - Ciências Naturais e Medicina"
+  descricao: "Modelo para espécimes biológicos (taxidermia, via úmida), amostras geológicas, fósseis e instrumentos médicos/laboratoriais."
+
+campos:
+  - id: "o:resource_template"
+    label: "O modelo de descrição no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "o:resource_class"
+    label: "A classe do documento no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "dcterms:title"
+    label: "O Nome Comum do espécime"
+    cmd: "O Nome Comum do espécime ou Nome do Instrumento (ex. 'Tucano-toco', etc)"
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "dcterms:creator"
+    label: "O nome do Coletor"
+    cmd: "O nome do Coletor (quem encontrou o espécime) ou Fabricante (para instrumentos e equipamentos)"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:created"
+    label: "Data da coleta"
+    cmd: "Data da coleta (para biologia/geologia) ou Data de fabricação (para instrumentos)"
+    tipo: "DATA"
+    use: "1"
+
+  - id: "dcterms:spatial"
+    label: "Local de Coleta ou Origem Geográfica"
+    cmd: "Local de Coleta ou Origem Geográfica (Bioma, Município, Formação Geológica)"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:medium"
+    label: "Método de preservação ou Material"
+    cmd: "Método de preservação ou Material (ex. 'Taxidermia', 'Via úmida/Formol', 'Aço Cirúrgico', 'Latão')"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:description"
+    label: "Descrição morfológica detalhada"
+    cmd: "Descrição morfológica detalhada como cores, formas, dimensões e estado físico visual"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:instructionalMethod"
+    label: "A Função ou Modo de Uso do objeto."
+    cmd:
+      Para instrumentos. A Função ou Modo de Uso do objeto. Para espécimes: descreva o habitat original.
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "As Palavras-chave"
+    cmd: "As Palavras-chave"
+    tipo: "PALAVRAS"
+    use: "1"
+
+  - id: "dcterms:type"
+    label: "Tipo deste documento ou item"
+    cmd: "Tipo deste documento ou item (jornal - carta - artigo jornalistico - etc.)"
+    tipo: ""
+    use: "1"

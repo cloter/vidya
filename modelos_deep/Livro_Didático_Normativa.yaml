@@ -1,0 +1,46 @@
+info:
+  nome: "Livro Didático - Dimensão Normativa"
+  descricao: "Modelo para análise da visão do autor sobre leis, ordem social, moralidade e religião."
+
+campos:
+  - id: "dcterms:title"
+    label: "Elemento Normativo"
+    cmd: "Extraia o elemento legal ou moral citado (ex - Constituição, Tratado de Madri, Dogmas Religiosos)."
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "Categoria Normativa"
+    cmd: "Classifique em - Legislação e Tratados, Ordem Social e Moralidade, ou Religião como Norma."
+    tipo: ""
+    use: "1"
+
+  - id: "schema:ratingValue"
+    label: "Valência Ideológica"
+    cmd: "Atribua Valência Positiva (+) ou Valência Negativa (-) à norma."
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:description"
+    label: "Justificativa da Valência (Contexto)"
+    cmd: "Resuma como a norma é vista (ex - lei como fator civilizatório, ou moralidade como opressão)."
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "bibo:content"
+    label: "Unidade de Registro (Frase/Parágrafo)"
+    cmd: "Transcreva a frase ou parágrafo original de onde a informação foi extraída."
+    tipo: "LONGO"
+    use: "1"
+
+  - id: "dcterms:type"
+    label: "Tipo de Registro"
+    cmd: "Tipo deste documento ou item (ex - unidade de análise qualitativa - frase)."
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:creator"
+    label: "Autor"
+    cmd: "O nome do Autor do livro ao qual pertence esta item"
+    tipo: ""
+    use: "1"

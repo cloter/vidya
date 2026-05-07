@@ -1,0 +1,70 @@
+info:
+  nome: "Jornal (original) - Justiça e Administração Pública"
+  descricao: "Modelo para descrição de atos oficiais (decretos, leis, editais), notícias forenses e atividades do poder público."
+
+campos:
+  - id: "o:resource_template"
+    label: "O modelo de descrição no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "o:resource_class"
+    label: "A classe do documento no Omeka S"
+    cmd: ""
+    tipo: ""
+    use: "0"
+
+  - id: "dcterms:title"
+    label: "Título contendo o Tipo e o Número do ato ou da notícia forense"
+    cmd: "Título contendo o Tipo e o Número do ato ou da notícia forense"
+    tipo: "TITULO"
+    use: "1"
+
+  - id: "dcterms:identifier"
+    label: "O número oficial e ano do ato normativo (ex. Lei 4.500/1950)"
+    cmd: "O número oficial e ano do ato normativo (ex. Lei 4.500/1950)"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:type"
+    label: "Classificação do documento como Decreto, Lei, Portaria, Edital, Sentença Judicial, etc."
+    cmd: "Classificação do documento como Decreto, Lei, Portaria, Edital, Sentença Judicial, etc."
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:publisher"
+    label: "O Órgão Público ou Instituição emissora (ex. Prefeitura, Câmara, Tribunal)"
+    cmd: "O Órgão Público ou Instituição emissora (ex. Prefeitura, Câmara, Tribunal)"
+    tipo: ""
+    use: "1"
+
+  - id: "bibo:content"
+    label: "Transcrição da Ementa (resumo oficial) ou o texto principal do ato"
+    cmd: "Transcrição da Ementa (resumo oficial) ou o texto principal do ato"
+    tipo: "CURTO"
+    use: "1"
+
+  - id: "dcterms:date"
+    label: "A data de assinatura do ato ou da ocorrência do fato jurídico"
+    cmd: "A data de assinatura do ato ou da ocorrência do fato jurídico"
+    tipo: "DATA"
+    use: "1"
+
+  - id: "dcterms:spatial"
+    label: "A jurisdição ou município a que se refere o ato"
+    cmd: "A jurisdição ou município a que se refere o ato"
+    tipo: ""
+    use: "1"
+
+  - id: "foaf:name"
+    label: "Nomes de autoridades ou pessoas citadas no ato (ex. Prefeito assinante, Réu)"
+    cmd: "Nomes de autoridades ou pessoas citadas no ato (ex. Prefeito assinante, Réu)"
+    tipo: ""
+    use: "1"
+
+  - id: "dcterms:subject"
+    label: "As Palavras-chave"
+    cmd: "As Palavras-chave"
+    tipo: "PALAVRAS"
+    use: "1"
