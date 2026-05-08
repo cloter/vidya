@@ -51,9 +51,6 @@ python3 /home/$USER/Projetos/pattypan-code/code/openwebui-companion.py -a chat -
 DB_PATH = os.path.expanduser("~/vidya/projetos/process_metadata.db")
 DB_TABLE="metadata"
 
-# MoonShot API Key
-# sk-cIJQ1UnWkiXgc2HgacQqCZxV3LoxTlNUEncSkvVSPPgkyvBm
-
 # /home/$USER/Documentos/Documentos-PDF-Teste-IA/
 #!/usr/bin/env python3
 
