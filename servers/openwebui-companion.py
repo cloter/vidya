@@ -42,10 +42,10 @@ except ImportError:
 
 """
 DOC="/home/$USER/Documentos/CASE 2017/Gmail - Confirmação de inscrição para CASE 2017 - Pedido AH34ML.pdf" 
-python3 /home/$USER/Projetos/pattypan-code/code/openwebui-companion.py -a upload -d "$DOC"
+openwebui-companion.py -a upload -d "$DOC"
 
 FID=b3b78547-e012-4d4d-ba7e-1beb183e2667
-python3 /home/$USER/Projetos/pattypan-code/code/openwebui-companion.py -a chat -c $FID -m 2
+openwebui-companion.py -a chat -c $FID -m 2 -f 0
 """
 
 DB_PATH = os.path.expanduser("~/vidya/projetos/process_metadata.db")
